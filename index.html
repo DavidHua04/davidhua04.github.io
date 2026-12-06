@@ -53,15 +53,31 @@
             <p><strong>From September 2026 – April 2027</strong></p>
             <p>Secured a fall and winter placement as a software engineer intern at Visier.</p>
             <ul>
-                <li>Contributed to the backend services behind interactive dashboards, data visualizations 
-                    and scheduled report delivery in the enterprise people-analytics product,
-                    using Scala, TypeScript, Angular, RxJS, NgRx and Less.</li>
-                <li>Prototyped a feature that enables Visier's AI agent to generate reports from natural language requests.</li>
-                <li>Setting up the frontend build for Visier's next-generation conversational AI product,
-                    supporting a new React and Tailwind CSS stack.</li>
-                <li>Enabled multi-language support for customers in other countries, extending the product's localization coverage.</li>
-                <li>Maintained the team's daily workflow tools and built new team-specific shell tools to enhance the team's production, 
-                    including a smart branch-switcher and a ticket-start automation.</li>
+                <li>Building the HTTP layer for Vee, Visier's next-generation AI assistant, keeping authenticated sessions
+                    (session tokens, cookies) consistent across the frontend, backend and agent server.</li>
+                <li>Designed and built a developer-workflow CLI integrating Jira, Bitbucket, Jenkins, tmux, iTerm2, git worktree
+                    and AI coding agents, automating the ticket lifecycle with human review before every external action.
+                    Presented it to the 15-person team at a monthly workflow-sharing session.
+                    <ul>
+                        <li>Ticket start: fetches the ticket and converts it into agent-readable Markdown, creates and switches to a branch
+                            following the team's naming rules, syncs the code to the remote dev server, moves the ticket to In Progress,
+                            and has an AI agent make a first exploration and fix attempt for human review.</li>
+                        <li>Remote dev servers: starts, restarts or attaches to named dev servers in tmux sessions on the remote machine
+                            with one command, skips servers that are already running, and opens multiple sessions in iTerm2 split panes.</li>
+                        <li>Pull requests: checks preconditions such as ticket ownership and unpushed or uncommitted changes, drafts the PR
+                            description from the ticket notes and git diff, lets the developer edit it, then opens a draft PR on Bitbucket
+                            with the team's title format and default reviewers.</li>
+                        <li>Handoff to testing: drafts a manual test guide for teammates, lets the developer edit it, writes it to the
+                            Jira ticket and moves the ticket to awaiting testing.</li>
+                        <li>Branch switcher: fuzzy-matches branch names with fzf and saves and restores uncommitted changes per branch.</li>
+                        <li>While building these tools, traced a recurring sync issue to an internal code-sync tool
+                            and submitted a fix for an input-validation bug in it.</li>
+                    </ul>
+                </li>
+                <li>Resolved 20+ bugs across the people-analytics product's dashboards, visualizations and scheduled reports,
+                    using Scala, TypeScript, Angular, RxJS and NgRx, including restoring localized text on a page
+                    that failed to load its language resources.</li>
+                <li>Prototyped, in an internal hackathon, a feature that lets Visier's AI agent generate reports from natural language requests.</li>
             </ul>
 
             <h3>Undergraduate Teaching Assistant, UBC, Vancouver</h3>
